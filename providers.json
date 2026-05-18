@@ -8,7 +8,7 @@
     { "id": "idfc", "files": ["idfc/transfer_idfc.json"] },
     { "id": "luxon", "files": ["luxon/transfer_luxon.json"] },
     { "id": "mercadopago", "files": ["mercadopago/transfer_mercadopago.json"] },
-    { "id": "mercury", "files": ["mercury/mercury-wires.json"] },
+    { "id": "mercury", "files": ["mercury/transfer_mercury.json"] },
     { "id": "monzo", "files": ["monzo/transfer_monzo.json"] },
     { "id": "paypal", "files": ["paypal/transfer_paypal.json", "paypal/register_paypal.json", "paypal/transfer_business_paypal.json"] },
     { "id": "revolut", "files": ["revolut/transfer_revolut.json"] },
@@ -18,6 +18,7 @@
     { "id": "wise", "files": ["wise/transfer_wise.json", "wise/register_wise.json"] },
     { "id": "n26", "files": ["n26/transfer_n26.json"] },
     { "id": "alipay", "files": ["alipay/transfer_alipay.json", "alipay/register_alipay.json"] },
-    { "id": "td_bank", "files": ["td_bank/transfer_zelle.json"] }
+    { "id": "td_bank", "files": ["td_bank/transfer_zelle.json"] },
+    { "id": "wellsfargo", "files": ["wellsfargo/transfer_zelle.json"] }
   ]
 }
